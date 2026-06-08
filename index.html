@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Za Mašu ❤️</title>
+    <style>
+        :root {
+            --primary-color: #ff4d6d;
+            --secondary-color: #ff85a1;
+            --bg-color: #fff0f3;
+            --text-color: #2b2d42;
+            --card-bg: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            padding-bottom: 50px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            border-bottom-left-radius: 40px;
+            border-bottom-right-radius: 40px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            font-style: italic;
+            opacity: 0.9;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Automatsko numerisanje kartica kroz CSS brojač */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+            counter-reset: razlog-counter;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-left: 5px solid var(--primary-color);
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(255, 77, 109, 0.2);
+        }
+
+        /* CSS magija koja automatski ispisuje "Razlog #X" ispred teksta */
+        .card::before {
+            counter-increment: razlog-counter;
+            content: "Razlog #" counter(razlog-counter);
+            display: inline-block;
+            background: var(--secondary-color);
+            color: white;
+            padding: 3px 10px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+            width: max-content;
+        }
+
+        .card-text {
+            font-size: 1.05rem;
+            font-weight: 500;
+            word-wrap: break-word;
+        }
+
+        .cta-section {
+            text-align: center;
+            margin: 50px 0;
+            padding: 40px 20px;
+            background: var(--card-bg);
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+
+        .cta-section h2 {
+            font-size: 1.8rem;
+            word-wrap: break-word;
+        }
+
+        .hearts {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            margin-top: 20px;
+            word-break: break-all;
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.02); }
+            100% { transform: scale(1); }
+        }
+        
+        .highlight {
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+
+        /* Medijski upiti (Media Queries) za ekstremnu responzivnost */
+        @media (max-width: 768px) {
+            .hero {
+                padding: 40px 15px;
+                border-bottom-left-radius: 25px;
+                border-bottom-right-radius: 25px;
+            }
+            .hero h1 {
+                font-size: 2rem;
+            }
+            .grid {
+                grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+                gap: 15px;
+            }
+            .cta-section {
+                padding: 30px 15px;
+            }
+            .cta-section h2 {
+                font-size: 1.4rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .grid {
+                grid-template-columns: 1fr; /* Na baš malim ekranima sve ide u jednu kolonu */
+            }
+            .card {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <h1>ZA MAŠU ❤️</h1>
+        <p>RAZLOGA ZAŠTO TREBA DA MI DAŠ ŠANSU</p>
+    </section>
+
+    <div class="container">
+
+        <div class="grid">
+            <div class="card"><div class="card-text">Jer mi se svidjas</div></div>
+            <div class="card"><div class="card-text">Jer bi bio dobar</div></div>
+            <div class="card"><div class="card-text">Jer bi se jako lepo provela I osecala</div></div>
+            <div class="card"><div class="card-text">Jer ne mogu da prestanem da razmisljam o tebi</div></div>
+            <div class="card"><div class="card-text">Jer ce ti zivot krenuti na bolje</div></div>
+            <div class="card"><div class="card-text">Jer sam stvoren da budem sa tobom</div></div>
+            <div class="card"><div class="card-text">Jer bi te vodio gde god pozelis</div></div>
+            <div class="card"><div class="card-text">Jer bi te naucio puno stvari</div></div>
+            <div class="card"><div class="card-text">Jer bi uvek bila vesela</div></div>
+            <div class="card"><div class="card-text">Jer nikad nebi bila tuzna</div></div>
+            <div class="card"><div class="card-text">Jer bi te uvek zasmejavao</div></div>
+            <div class="card"><div class="card-text">Jer bi se uvek trudio oko tebe</div></div>
+            <div class="card"><div class="card-text">Jer bi te uvek saslusao</div></div>
+            <div class="card"><div class="card-text">Jer sam kreativan</div></div>
+            <div class="card"><div class="card-text highlight">JER SI PRELEPA</div></div>
+            <div class="card"><div class="card-text">Jer bih uvek bio tu da pomognem</div></div>
+            <div class="card"><div class="card-text">Kad god nesto treba tebi ili tvojoj porodici</div></div>
+            <div class="card"><div class="card-text">Jer sam se prelepo osecao dok smo se dopisivali</div></div>
+            <div class="card"><div class="card-text">Jer sam dobronameran I ne zelim Nista lose</div></div>
+            <div class="card"><div class="card-text">Jer sam pricljiv</div></div>
+            <div class="card"><div class="card-text">Jer bi uvek imali tema za razgovor</div></div>
+            <div class="card"><div class="card-text">Jer bih te uvek razumeo</div></div>
+            <div class="card"><div class="card-text">Jer bih te uvek saslusao</div></div>
+            <div class="card"><div class="card-text">Jer sam otvoren I uvek bih ti rekao ono sto osecam</div></div>
+            <div class="card"><div class="card-text">Jer sam Veljko</div></div>
+            <div class="card"><div class="card-text">Jer umem da priznam gresku</div></div>
+            <div class="card"><div class="card-text">Jer NISAM NARCISOIDAN SAMO MORAM SEBE DA HVALIM (PRETESKO JE)</div></div>
+            <div class="card"><div class="card-text">Jer bi ti vreme brzo proslo</div></div>
+            <div class="card"><div class="card-text">Jer nisam umisljen</div></div>
+            <div class="card"><div class="card-text">Jer mi se JAKOOOOOOOOOOOOOOOOOOOOO svidjas</div></div>
+            <div class="card"><div class="card-text">Jer sam skroman</div></div>
+            <div class="card"><div class="card-text">Jer sam fin</div></div>
+            <div class="card"><div class="card-text">Jer se nadam da sam te naterao da citas do ovde</div></div>
+            <div class="card"><div class="card-text">Jer bih uvek bio tu u teskim trenutcima</div></div>
+            <div class="card"><div class="card-text">Jer bi mozda kliknuli</div></div>
+            <div class="card"><div class="card-text">Jer bih te svaki put odpratio do kuce</div></div>
+            <div class="card"><div class="card-text">Jer sam ambiciozan</div></div>
+            <div class="card"><div class="card-text">Znam da se salim na svoj racun</div></div>
+            <div class="card"><div class="card-text highlight">Jer si preslatkaaaa</div></div>
+            <div class="card"><div class="card-text">Jer sam uvek tacan na vreme</div></div>
+            <div class="card"><div class="card-text">Jer nikada ne bih Buljio u fon dok smo zajedno</div></div>
+            <div class="card"><div class="card-text">Jer se trudim</div></div>
+            <div class="card"><div class="card-text highlight">JER NEMAS STA DA IZGUBISSSSS</div></div>
+            <div class="card"><div class="card-text">Jer znam svaku precicu po gradu</div></div>
+            <div class="card"><div class="card-text">Jer odgovaram brzo</div></div>
+            <div class="card"><div class="card-text">Jer uvek zapamtim sitne detalje koje bi mi rekla</div></div>
+            <div class="card"><div class="card-text">Jer sam ispisao punoo razloga</div></div>
+            <div class="card"><div class="card-text">Jer sam protective</div></div>
+            <div class="card"><div class="card-text">Jer na prvu prepoznam kakva je Osoba zapravo i ti si Predobra I preslatka</div></div>
+            <div class="card"><div class="card-text">Jer sam jako drustven tip</div></div>
+            <div class="card"><div class="card-text">Jer bih bio tvoj stit ako dodje do zombi apokalipse</div></div>
+            <div class="card"><div class="card-text">Jer je grehota da budem tuzan</div></div>
+            <div class="card"><div class="card-text">Jer sam potrosio tonu inspiracije na ovo \</div></div>
+            <div class="card"><div class="card-text">Jer treba da cenis trud</div></div>
+            <div class="card"><div class="card-text">Jer bih ti bio I decko I drug I brat I sve sto pozelis (Osim druga I poznanika)</div></div>
+            <div class="card"><div class="card-text">Jer ne bih pisao ovo da ne vidim najbolje u tebi</div></div>
+            <div class="card"><div class="card-text">Jer odbijam da prihvatim da je zadnja poruka u DM ,,ok”</div></div>
+            <div class="card"><div class="card-text">Jer ako ikada imas problem sa tehnologijom Ja sam tu</div></div>
+            <div class="card"><div class="card-text">Jer je tvoj jedini zadatak da se pojavis</div></div>
+            <div class="card"><div class="card-text">Jer ako padne kisa neces pokisnuti makar ja setao bez majice</div></div>
+            <div class="card"><div class="card-text">Jer ti necu slati 2030347384,3434343 poruka ako kazes da si zauzeta ili ucis</div></div>
+            <div class="card"><div class="card-text">Jer ce me tvoje macke zgotiviti</div></div>
+            <div class="card"><div class="card-text">Jer ako mi se ne javis posle ovoga ja cu biti tugica</div></div>
+            <div class="card"><div class="card-text">Jer ako ne odgovoris na ovo poslacu ti jos</div></div>
+            <div class="card"><div class="card-text">Jer tvoj osmeh uzivo vredi vise nego 10000000000000 emojia</div></div>
+            <div class="card"><div class="card-text">Jer moram da ti uzivo Kazem SIX SEVENNN</div></div>
+            <div class="card"><div class="card-text">Jer Mi se bas bas bas svidjas I mislim da ne mozes Nista da izgubis ako samo izadjes napolje samnom</div></div>
+            <div class="card"><div class="card-text">Jer Ne glumim nekog gasercica</div></div>
+            <div class="card"><div class="card-text">Jer ako si ne raspolozena ili bolesna donosim ti sta god ti treba</div></div>
+            <div class="card"><div class="card-text">Jer bi se izcimao da dodjem skroz iz kaca samo da te vidim</div></div>
+            <div class="card"><div class="card-text">Jer zelim da ti sve ovo Kazem uzivo a ne samo ovako ko bolid neki</div></div>
+            <div class="card"><div class="card-text">Jer ako zaboravis slusalice dacu ti moje</div></div>
+            <div class="card"><div class="card-text">Jer zelim da upoznam zelenog (mislim na macku )</div></div>
+            <div class="card"><div class="card-text">Jer bih ti pomogao oko bilo kog testa</div></div>
+            <div class="card"><div class="card-text">Jer te molimmmmmm da izadjemo makar na posata</div></div>
+            <div class="card"><div class="card-text">Jer mi je otpala rukaa</div></div>
+            <div class="card"><div class="card-text">Jer ako ti se ne prica mogu samo da cutim I da te gledam</div></div>
+            <div class="card"><div class="card-text">Jer sam se sad setio da sam te sanjao pre fzn nedelju dana</div></div>
+            <div class="card"><div class="card-text">Jer ne moramo samo da setamo kejom mozemo i da pecamo</div></div>
+            <div class="card"><div class="card-text">Jer u tvoj inbox nikada nije stigao neko ovako uporan</div></div>
+            <div class="card"><div class="card-text">Jer nisam lep ali nisam ni ruzan ali raketa do leta</div></div>
+            <div class="card"><div class="card-text">Jer ako prezivis citanje ovoga Dugujem ti sta god pozelis</div></div>
+            <div class="card"><div class="card-text">Jer znam gde zivis docu ispred kuce da molim</div></div>
+            <div class="card"><div class="card-text">Jer sam se toliko trudio da sam pisao tvojoj najboljoj drugarici da mi se javis</div></div>
+            <div class="card"><div class="card-text">Jer sad kada bi mi stigla tvoja poruka probudio bi milku</div></div>
+            <div class="card"><div class="card-text">Jer bih te upoznao sa milkom</div></div>
+            <div class="card"><div class="card-text">Jer ne trazim da glumis volecu te takvu kakva jesi</div></div>
+            <div class="card"><div class="card-text">Jer ti blejim na tt profilu I ne mogu da prestanem da gledam u tvoje oci</div></div>
+            <div class="card"><div class="card-text">Jer sam najjaci</div></div>
+            <div class="card"><div class="card-text">Jer mi se vrat usinuo I boli ufff</div></div>
+            <div class="card"><div class="card-text">Jer pricam sa mojom mamom o tebi</div></div>
+            <div class="card"><div class="card-text">Jer nikada necu prosuti kokice po tebi</div></div>
+            <div class="card"><div class="card-text">Jer sam vredan</div></div>
+            <div class="card"><div class="card-text">Jer bih ti nosio torbu I ako ne mogu da hodam</div></div>
+            <div class="card"><div class="card-text">Jer sam pogledao film koji me skoro ni ne zanima samo da bih mogao da pricam o njemu sa TOBOM</div></div>
+            <div class="card"><div class="card-text">Jer bih uvek bio tu za tebe</div></div>
+            <div class="card"><div class="card-text">Jer bih naucio Spanski da ti prevodim muziku koju slusas</div></div>
+            <div class="card"><div class="card-text">Jer bih pricao sa tvojom mamom I Svideo bih joj se</div></div>
+            <div class="card"><div class="card-text highlight">JER SI PROCITALA 100 razloga</div></div>
+            <div class="card"><div class="card-text">Jer bih te branio pred svima cak I kad znam da nisi upravu</div></div>
+            <div class="card"><div class="card-text">Jer bih te smarao jesi dobro I kako si I sta radis I sve</div></div>
+            <div class="card"><div class="card-text">Jer nikada nebih pustio da ides sama kuci kad je kasno</div></div>
+            <div class="card"><div class="card-text">Jer bih te pitao za misljenje svaki put kada se dvoumim</div></div>
+            <div class="card"><div class="card-text">Jer bih te iznenadio sa sitnicama svaki put</div></div>
+            <div class="card"><div class="card-text">Jer sam ja taj</div></div>
+            <div class="card"><div class="card-text">Jer bih dosao da gledam svaki tvoj Ples ili concert kako se zove ne znam</div></div>
+            <div class="card"><div class="card-text">Jer bih ti odgovorio na poruku I da u tom trenutku berem karton</div></div>
+            <div class="card"><div class="card-text">Jer Ne znam sta vise da napisem</div></div>
+            <div class="card"><div class="card-text">Jer bih bio tvoj kamen oslonac</div></div>
+        </div>
+
+        <div class="cta-section">
+            <h2 class="highlight">JER MI SE SVIDJAS JAKOOO</h2>
+            <div class="hearts">
+                &lt;33333333333333333333333333333333333333333333333
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
